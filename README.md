@@ -1,5 +1,5 @@
 <h1 align="center">
-  <a href="https://ydah.github.io/bullematic/"><img src="assets/logo-header.svg" width="320" alt=""></a><br>
+  <a href="https://ydah.github.io/bullematic/"><img src="assets/logo-header.svg" alt="Bullematic header logo"></a><br>
   bullematic
 </h1>
 
