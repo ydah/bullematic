@@ -4,8 +4,18 @@
 </p>
 
 <p align="center">
-  <a href="https://badge.fury.io/rb/bullematic"><img src="https://badge.fury.io/rb/bullematic.svg" alt="Gem Version"></a>
-  <a href="https://github.com/ydah/bullematic/actions/workflows/test.yml"><img src="https://github.com/ydah/bullematic/actions/workflows/test.yml/badge.svg" alt="CI"></a>
+  <a href="https://rubygems.org/gems/bullematic"><img src="https://img.shields.io/gem/v/bullematic?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
+  <a href="https://rubygems.org/gems/bullematic"><img src="https://img.shields.io/gem/dt/bullematic?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
+  <a href="bullematic.gemspec"><img src="https://img.shields.io/badge/Ruby-3.1%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.1.0"></a>
+  <a href="https://github.com/ydah/bullematic/actions/workflows/test.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/bullematic/test.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ydah/bullematic/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/bullematic/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
+  <a href="https://ydah.github.io/bullematic/"><img src="https://img.shields.io/badge/website-project-317a66?style=flat-square" alt="Website"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-history-626b80?style=flat-square" alt="Changelog"></a>
+  <a href="https://github.com/ydah/bullematic/issues"><img src="https://img.shields.io/github/issues/ydah/bullematic?style=flat-square&amp;label=issues" alt="Open issues"></a>
 </p>
 
 <p align="center">
